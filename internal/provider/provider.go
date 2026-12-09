@@ -264,6 +264,7 @@ func (p *unifiProvider) Resources(_ context.Context) []func() resource.Resource 
 		NewNTPResource,
 		NewWANSLAResource,
 		NewSNMPResource,
+		NewSwitchSettingResource,
 		NewDeviceManagementResource,
 		NewDevicePortOverrideResource,
 		NewDeviceManagementNetworkResource,
